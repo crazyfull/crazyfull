@@ -1,5 +1,5 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=crazyfull&style=flat-square&color=2ea043&label=Views)
-# Hi, I'm Mojtaba Kahvand 👋
+# Mojtaba Kahvand 
 
 I'm a software developer who enjoys building things, solving problems, and finding better or simpler ways to get things done.
 
