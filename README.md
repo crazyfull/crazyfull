@@ -1,17 +1,29 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=crazyfull&style=flat-square&color=2ea043&label=PROFILE+VIEWS)
-# Mojtaba Kahvand
+# Hi, I'm Mojtaba Kahvand 👋
 
-**C/C++ Software Engineer · Systems Programming · Network Engineering**
+I'm a software developer who enjoys building things, solving problems, and finding better or simpler ways to get things done.
 
-I design and develop software infrastructure with a focus on systems programming, network services, and real-time communication.
+My main areas of interest are systems programming, network programming, and backend development. I particularly enjoy working with C and C++, building network services and libraries, exploring protocols, and improving the performance and efficiency of the software I develop.
 
-My work involves building software components where performance, reliability, resource efficiency, and control over system-level behavior matter. I am particularly interested in network protocol implementations, asynchronous architectures, and cross-platform C++ development.
+I'm interested in developing software for both Linux and Windows, as well as embedded systems and electronics, including microcontrollers and embedded Linux platforms.
 
-## Areas of Focus
+I don't limit myself to a particular type of project. I usually work on things that catch my interest, whether they involve software, networking, or electronics.
 
-- **Systems Programming:** Developing low-level software components and performance-conscious C/C++ applications.
-- **Network Engineering:** Designing network services, protocol implementations, and communication infrastructure.
-- **Real-Time Communication:** Building low-latency audio and data communication systems.
-- **Software Architecture:** Designing reusable libraries, modular components, and maintainable application infrastructure.
-- **Cross-Platform Development:** Building software for Linux, Windows, and Android.
+## Technologies & Areas of Interest
 
+- **Languages:** C, C++, PHP, JavaScript
+- **Web Technologies:** HTML, CSS
+- **Platforms:** Linux, Windows, Embedded Linux, Android(some experience)
+- **Core Interests:** Systems Programming, Network Programming, Backend Development, Network Protocols, Software Performance & Optimization
+- **Other Interests:** Electronics, Arduino, Embedded Systems, Microcontrollers, Single-Board Computers
+
+## Featured Projects
+
+- [RavAva](https://github.com/crazyfull/RavAva) — Lightweight cross-platform real-time voice engine.
+- [libEZRadius](https://github.com/crazyfull/libEZRadius) — Event-driven RADIUS client/server library.
+- [netRector](https://github.com/crazyfull/netRector) — Asynchronous networking library for Linux.
+- [RizWEB](https://github.com/crazyfull/RizWEB) — Lightweight event-driven C++ HTTP/WebSocket server.
+
+## Beyond Coding
+
+Outside of programming, I enjoy computer networking, electronics, computer games, and learning about scientific and technical subjects that spark my curiosity.
